@@ -1,3 +1,9 @@
+Project name: Enterprise Knowledge Copilot
+Domain: Enterprise internal knowledge management / employee productivity
+Duration to describe: 3 months
+Role: Full-Stack AI Engineer
+Technology: React, Node.js, Express, Python optional, OpenAI/Azure OpenAI, AWS, Docker, Kubernetes
+
 Welcome to the enterprise-rag-api wiki!
 
 1. Where is your actual project stored?
